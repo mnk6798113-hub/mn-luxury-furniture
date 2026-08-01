@@ -35,7 +35,7 @@ export default function Home() {
         </p>
 
         <p className="mt-8 text-xl">
-          Owner: <span className="font-bold text-yellow-300">Muhammad Nawaz</span>
+        <span className="font-bold text-yellow-300">Owner: Muhammad Nawaz Khan </span>
         </p>
 
         <div className="mt-10">
@@ -277,7 +277,7 @@ export default function Home() {
         </h3>
 
         <p className="mt-3">
-          Owner: Muhammad Nawaz
+        Owner: Muhammad Nawaz Khan
         </p>
 
         <p className="mt-2">
